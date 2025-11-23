@@ -1,0 +1,22 @@
+# Build files
+nids
+*.exe
+*.out
+*.o
+
+# CMake and Make artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Logs
+logs/*.log
+
+# PCAP test files
+*.pcap
+
+# OS junk
+.DS_Store
+Thumbs.db
